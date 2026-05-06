@@ -8,7 +8,7 @@ use App\Http\Controllers\MasyarakatController;
 Auth::routes();
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('masyarakat.create');
 });
 
 
